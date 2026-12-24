@@ -3,7 +3,7 @@
 import os, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VER = "1.0.2"
+VER = "1.0.3"
 OUT = os.path.join(HERE, "dist", "zotero-doi-batch-%s.xpi" % VER)
 FILES = ["manifest.json", "bootstrap.js", "doibatch.js", "icon.png", "README.md", "LICENSE"]
 

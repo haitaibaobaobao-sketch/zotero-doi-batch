@@ -1,4 +1,4 @@
-// DOI 批量导入 v1.0.0
+// DOI 批量导入 v1.0.3
 // 粘贴一列 DOI / 论文标题 → 从 Crossref 抓文献信息 → 批量建成 Zotero 条目
 // 同时给「文献标识查询助手」浏览器扩展开本地接口：/doi-batch/ping、/doi-batch/import
 // 作者：小猫Lolita日记
